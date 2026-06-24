@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Mosaico Tiendas",
+  "version": "2.0",
+  "description": "Abre todas las tiendas en mosaico perfecto con un clic",
+  "permissions": ["tabs", "windows", "system.display"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  }
+}
